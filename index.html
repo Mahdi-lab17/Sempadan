@@ -83,6 +83,16 @@ button.btn{border:0;cursor:pointer;font:inherit;font-weight:700}
 .qb{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .qb button{font:inherit;font-weight:800;padding:12px 28px;border-radius:12px;border:2px solid var(--br);background:var(--sf);color:var(--br);cursor:pointer}
 #qf{margin:16px 0;color:var(--mut)}
+[data-v=isu] .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+.sh{margin:32px 0 12px;font-size:1.2rem}
+.sc button{display:block;width:100%;text-align:left;margin-top:8px;padding:10px 14px;border-radius:10px;border:1.5px solid var(--ln);background:var(--sf);color:var(--ink);font:inherit;cursor:pointer}
+.sc button.yes{border-color:#16a34a;background:rgba(22,163,74,.16)}
+.sc button.no{border-color:#ea580c;background:rgba(234,88,12,.16)}
+.sc .fb{margin-top:12px;font-weight:600}
+.say{display:flex;flex-wrap:wrap;gap:10px}.say span{background:var(--sf);border:1.5px solid var(--br);border-radius:99px;padding:8px 16px;font-weight:600}
+.chain{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));list-style:none;padding:0;margin:0}
+.chain li{margin:0;background:var(--sf);border:1px solid var(--ln);border-top:4px solid var(--g2);border-radius:12px;padding:12px}
+.chain b{display:block;color:var(--g3)}
 </style>
 </head>
 <body>
@@ -97,7 +107,7 @@ button.btn{border:0;cursor:pointer;font:inherit;font-weight:700}
 <header class="hero"><div>
 <span class="tag">🔥 INISIATIF KESEDARAN MORAL &amp; SAHSIAH PELAJAR</span>
 <h1>Program Sempadan</h1>
-<p class="sub">-SEMPADAN ANTARA KAU DAN AKU-<br>Bebas daripada Kegiatan Tidak Bermoral &amp; Bersekedudukan.</p>
+<p class="sub">Bina benteng, jaga maruah:<br>Bebas daripada Kegiatan Tidak Bermoral &amp; Bersekedudukan.</p>
 <p>Bukan sekadar sekatan, tetapi pembinaan jati diri, kesedaran maruah dan bimbingan. Membantu pelajar Tingkatan 3 memahami sempadan pergaulan dan membuat keputusan yang bijak.</p>
 <a class="btn bp" href="#isu">Teroka Modul Sempadan →</a><a class="btn bo" href="#bantuan">📞 Talian Bantuan</a>
 </div>
@@ -120,11 +130,18 @@ button.btn{border:0;cursor:pointer;font:inherit;font-weight:700}
 <p class="lead">Kenali apa itu pergaulan bebas, kenapa remaja mudah terjebak, dan apa tanda amarannya.</p>
 <div class="grid">
 <div class="card"><h3>🚧 Apa itu pergaulan bebas?</h3><p>Pergaulan antara lelaki dan perempuan yang tidak lagi menjaga batas agama, adab dan nilai masyarakat, contohnya berdua-duaan di tempat sunyi, bersentuhan tanpa batas, atau hubungan yang disembunyikan daripada keluarga.</p></div>
-<div class="card"><h3>⚠️ Tingkah laku tidak bermoral</h3><p>Perbuatan yang bertentangan dengan nilai moral dan peraturan sekolah, termasuk salah laku seksual, paksaan atau gangguan, serta berkongsi kandungan tidak sesuai atau gambar peribadi.</p></div>
+<div class="card"><h3>⚠️ Tingkah laku tidak bermoral</h3><p>Perbuatan yang bertentangan dengan nilai moral dan peraturan sekolah, termasuk salah laku seksual, paksaan atau gangguan, serta berkongsi kandungan tidak sesuai atau gambar peribadi.</p><p style="margin-top:8px"><b>Bersekedudukan:</b> lelaki dan perempuan hidup bersama tanpa perkahwinan yang sah.</p></div>
 <div class="card"><h3>🎢 Kenapa remaja terdedah?</h3><p>Emosi yang turun naik, rasa ingin tahu, tekanan rakan sebaya dan pengaruh media sosial boleh membuat keputusan dibuat dalam sekelip mata, bukan selepas difikirkan.</p></div>
 <div class="card"><h3>🚩 Tanda amaran</h3><ul><li>Diajak ke tempat sunyi atau tertutup</li><li>Dipujuk dengan ayat “kalau sayang, buktikan”</li><li>Diminta hantar gambar atau video peribadi</li><li>Disuruh rahsiakan daripada ibu bapa dan guru</li></ul></div>
 </div>
 <div class="note"><b>Kenapa Tingkatan 3 dan kenapa awal sesi?</b> Pelajar yang baru naik ke Tingkatan 3 sedang melalui peralihan emosi dan pemikiran. Program diadakan pada bulan pertama sesi persekolahan supaya mesejnya segar dan diingati apabila mereka berdepan situasi sebenar.</div>
+<h3 class="sh">🤔 Kalau kamu di tempat dia… (pilih jawapan)</h3>
+<div class="cols">
+<div class="card sc"><p>Danish ajak <b>Aina</b> ke rumahnya: “Mak ayah aku tak ada, kita lepak je.” Aina takut Danish merajuk.</p><button data-f="Rumah tanpa orang dewasa ialah situasi berisiko, dan “sekejap” mudah jadi lebih lama.">Pergi sekejap saja</button><button data-ok data-f="Bijak. Orang yang hormat kamu tak akan paksa.">Tolak, ajak jumpa ramai-ramai di tempat terbuka</button><button data-f="Diam tak selesaikan apa-apa dan dia mungkin terus memujuk. Jawab dengan jelas.">Diam dan tak balas</button><p class="fb" aria-live="polite"></p></div>
+<div class="card sc"><p>Dalam group WhatsApp, kawan hantar video lucah pelajar lain dan suruh <b>Haziq</b> sebarkan.</p><button data-f="Menyebarkannya satu jenayah, dan mangsa dalam video itu makin terseksa.">Forward kepada geng</button><button data-f="Lebih baik daripada forward, tetapi mangsa masih belum dibantu.">Abaikan saja</button><button data-ok data-f="Bijak. Kamu hentikan penyebaran dan bantu mangsa.">Tak sebar, terus beritahu guru atau ibu bapa</button><p class="fb" aria-live="polite"></p></div>
+</div>
+<h3 class="sh">🗣️ Cara kata TIDAK (cuba sebut kuat-kuat)</h3>
+<div class="say"><span>“Tak nak. Aku tak selesa.”</span><span>“Kalau kau hormat aku, jangan paksa.”</span><span>“Jom jumpa ramai-ramai.”</span><span>“Aku kena balik sekarang.”</span></div>
 </div></section>
 <section data-v="kesan"><div class="w">
 <h2><em>Modul 02:</em> Kesan Salah Laku Seksual</h2>
@@ -132,7 +149,17 @@ button.btn{border:0;cursor:pointer;font:inherit;font-weight:700}
 <div class="tabs" role="tablist"><button role="tab" data-tab="d1" aria-selected="true">👤 Diri</button><button role="tab" data-tab="d2" aria-selected="false">👪 Keluarga</button><button role="tab" data-tab="d3" aria-selected="false">🏘️ Masyarakat</button></div>
 <div class="card pane" id="d1"><ul><li>Maruah dan nama baik tercalar</li><li>Pelajaran terganggu dan tumpuan hilang</li><li>Tekanan emosi: rasa bersalah, takut, malu dan murung</li><li>Risiko kesihatan, termasuk jangkitan dan kehamilan yang tidak dirancang</li><li>Tindakan disiplin dan peluang masa depan terjejas</li></ul></div>
 <div class="card pane" id="d2" hidden><ul><li>Ibu bapa kecewa dan tertekan</li><li>Hubungan dalam keluarga menjadi renggang</li><li>Aib dan beban emosi ditanggung bersama</li><li>Tanggungjawab dan kos baharu yang belum mampu dipikul</li></ul></div>
-<div class="card pane" id="d3" hidden><ul><li>Imej sekolah dan komuniti terjejas</li><li>Kes keciciran sekolah dan bayi yang dibuang meningkat</li><li>Boleh mencetuskan pergaduhan dan keganasan, seperti babak dalam video induksi</li><li>Menambah beban sistem kebajikan, kesihatan dan keselamatan</li></ul></div>
+<div class="card pane" id="d3" hidden><ul><li>Imej sekolah dan komuniti terjejas</li><li>Boleh menyumbang kepada keciciran sekolah dan pembuangan bayi</li><li>Boleh mencetuskan pergaduhan dan keganasan dalam keluarga atau komuniti</li><li>Menambah beban sistem kebajikan, kesihatan dan keselamatan</li></ul></div>
+<h3 class="sh">⛓️ Satu keputusan, kesan berantai</h3>
+<ol class="chain"><li><b>Hari itu</b>Ikut emosi: “Sekali je.”</li><li><b>Selepas itu</b>Takut, rasa bersalah, mula menipu</li><li><b>Beberapa minggu</b>Hilang fokus belajar, khabar tersebar</li><li><b>Beberapa bulan</b>Keluarga, sekolah, mungkin polis terlibat</li><li><b>Masa depan</b>Peluang belajar dan kerjaya terjejas</li></ol>
+<p class="lead" style="margin:12px 0 0">Rantai ini boleh diputuskan pada bila-bila peringkat dengan mendapatkan bantuan.</p>
+<h3 class="sh">⚖️ Undang-undang yang kamu perlu tahu</h3>
+<div class="grid">
+<div class="card"><h3>Bawah 16 tahun</h3><p>Persetubuhan dengan perempuan bawah 16 tahun ialah <b>rogol</b>, walaupun dia “setuju” (Kanun Keseksaan, Seksyen 375). Hukuman boleh mencecah 20 tahun penjara dan sebat. Pelaku bawah 18 tahun diadili di Mahkamah Bagi Kanak-Kanak.</p></div>
+<div class="card"><h3>Gambar dan video</h3><p>Membuat, melihat atau menyebarkan bahan lucah membabitkan orang bawah 18 tahun ialah jenayah, termasuk gambar rakan sebaya (Akta Kesalahan-Kesalahan Seksual terhadap Kanak-Kanak 2017).</p></div>
+<div class="card"><h3>Pujukan dalam talian</h3><p>Memikat kanak-kanak sedikit demi sedikit untuk tujuan seksual (<i>grooming</i>) juga jenayah. Kalau ia berlaku kepada kamu, itu bukan salah kamu. Beritahu orang dewasa.</p></div>
+</div>
+<div class="note"><b>💭 Fikir sekejap:</b> Kalau ini berlaku kepada kamu, siapa yang akan terkesan? Siapa orang dewasa yang kamu boleh cari?</div>
 </div></section>
 
 <section data-v="mitos"><div class="w q">
@@ -201,6 +228,7 @@ $('qf').textContent=e?'Mahu kukuhkan ilmu? Cuba game Sekolah Harmoni pula.':'';
 $('qx').textContent=e?'↺ Main semula':'Seterusnya →';$('qx').hidden=!e;document.querySelector('.qb').hidden=e;qd=0}
 document.querySelectorAll('.qb button').forEach(function(b){b.onclick=function(){if(qd)return;qd=1;var ok=+b.dataset.a===Q[qi][1];if(ok)qs++;$('qf').textContent=(ok?'✅ Tepat! ':'❌ Belum tepat. ')+Q[qi][2];$('qx').hidden=false}});
 $('qx').onclick=function(){if(qi>=Q.length){qi=0;qs=0}else qi++;qr()};
+document.querySelectorAll('.sc button').forEach(function(b){b.onclick=function(){var c=b.parentNode,ok=b.hasAttribute('data-ok');c.querySelectorAll('button').forEach(function(x){x.classList.remove('yes','no')});b.classList.add(ok?'yes':'no');c.querySelector('.fb').textContent=(ok?'✅ ':'⚠️ ')+b.dataset.f}});
 qr();show();r.classList.add('js');
 </script>
 </body>
